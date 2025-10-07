@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Shopee Demo Clone</title>
+    <link rel="stylesheet" href="./shppe.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="logo">Shopee</div>
+            <div class="search-bar">
+                <input type="text" placeholder="Tìm kiếm sản phẩm, danh mục...">
+                <button>Tìm kiếm</button>
+            </div>
+            <div class="header-right">
+                <a href="#">Thông báo</a>
+                <a href="#">Đăng nhập</a>
+                <a href="#">Giỏ hàng</a>
+            </div>
+        </div>
+        <nav class="nav-categories">
+            <ul>
+                <li><a href="#">Trang điểm mặt</a></li>
+                <li><a href="#">Trang điểm môi</a></li>
+                <li><a href="#">Trang điểm mắt</a></li>
+                <li><a href="#">Kem dưỡng da</a></li>
+                <li><a href="#">Son môi</a></li>
+                <!-- thêm các danh mục khác -->
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Bộ lọc / sắp xếp -->
+    <section class="filter-sort">
+        <div class="sort-options">
+            <span>Sắp xếp theo:</span>
+            <select name="sort">
+                <option value="popular">Phổ biến</option>
+                <option value="newest">Mới nhất</option>
+                <option value="price_low_high">Giá: Thấp → Cao</option>
+                <option value="price_high_low">Giá: Cao → Thấp</option>
+            </select>
+        </div>
+        <div class="price-filter">
+            <span>Khoảng giá:</span>
+            <input type="number" placeholder="Từ">
+            <input type="number" placeholder="Đến">
+            <button>Áp dụng</button>
+        </div>
+    </section>
+
+    <!-- Danh sách sản phẩm -->
+    <section class="product-grid">
+        <!-- Sản phẩm mẫu -->
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x200" alt="Sản phẩm A">
+            <div class="product-info">
+                <h3>Sản phẩm A</h3>
+                <p class="price-current">₫1.000.000</p>
+                <p class="price-old">₫1.200.000</p>
+                <p class="sold">100 đã bán</p>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200x200" alt="Sản phẩm B">
+            <div class="product-info">
+                <h3>Sản phẩm B</h3>
+                <p class="price-current">₫850.000</p>
+                <p class="price-old">₫1.000.000</p>
+                <p class="sold">50 đã bán</p>
+            </div>
+        </div>
+
+        <!-- thêm các card sản phẩm khác -->
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-links">
+            <div>
+                <h4>Chăm sóc khách hàng</h4>
+                <a href="#">Trung tâm trợ giúp</a><br>
+                <a href="#">Hướng dẫn mua hàng</a>
+            </div>
+            <div>
+                <h4>Về Shopee</h4>
+                <a href="#">Giới thiệu</a><br>
+                <a href="#">Tuyển dụng</a>
+            </div>
+            <div>
+                <h4>Kết nối với chúng tôi</h4>
+                <a href="#">Facebook</a><br>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>©2025 Shopee Demo - Bản quyền thuộc về bạn</p>
+        </div>
+    </footer>
+
+</body>
+</html>

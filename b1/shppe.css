@@ -1,0 +1,190 @@
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Arial", sans-serif;
+    line-height: 1.5;
+    color: #333;
+}
+
+/* Header */
+.header {
+    border-bottom: 1px solid #eee;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ee4d2d; /* màu Shopee */
+}
+
+.search-bar {
+    flex: 1;
+    margin: 0 20px;
+    display: flex;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px 0 0 4px;
+}
+
+.search-bar button {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-left: none;
+    background-color: #ee4d2d;
+    color: white;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.header-right a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+/* Danh mục menu */
+.nav-categories {
+    background-color: #fff5f5;
+    padding: 10px 20px;
+}
+
+.nav-categories ul {
+    display: flex;
+    list-style: none;
+}
+
+.nav-categories ul li {
+    margin-right: 20px;
+}
+
+.nav-categories ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+/* Bộ lọc / sắp xếp */
+.filter-sort {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.filter-sort .sort-options, .filter-sort .price-filter {
+    display: flex;
+    align-items: center;
+}
+
+.filter-sort select, .filter-sort input {
+    margin-left: 10px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.filter-sort button {
+    margin-left: 10px;
+    padding: 6px 12px;
+    background-color: #ee4d2d;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Grid sản phẩm */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.product-card {
+    border: 1px solid #eee;
+    border-radius: 6px;
+    overflow: hidden;
+    background-color: #fff;
+    transition: box-shadow 0.2s;
+}
+
+.product-card:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+}
+
+.product-info {
+    padding: 10px;
+}
+
+.product-info h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.price-current {
+    color: #ee4d2d;
+    font-weight: bold;
+}
+
+.price-old {
+    text-decoration: line-through;
+    color: #999;
+    margin-left: 8px;
+}
+
+.sold {
+    font-size: 12px;
+    color: #999;
+    margin-top: 5px;
+}
+
+/* Footer */
+.footer {
+    background-color: #f8f8f8;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.footer-links div a {
+    display: block;
+    margin-top: 5px;
+    text-decoration: none;
+    color: #333;
+}
+
+.footer-links h4 {
+    margin-bottom: 10px;
+}
+
+.footer-bottom {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+}

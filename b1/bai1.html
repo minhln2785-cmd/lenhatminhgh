@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./day3.css">
+</head>
+
+<body>
+    
+    <form class="register-form" action="#" method="post">
+    <h1 style="text-align: center;">THÔNG TIN ĐĂNG KÝ</h1>
+    <!--HỌ TÊN-->
+    <label for="name">NHập HỌ TÊN</label>
+    <input type="text" id="name" name="name" placeholder="Nhập họ tên" required>
+    
+    <!--EMAIL-->
+    <label for="email"> NHẬP EMAIL</label>
+    <input  type="email" id="email" email="email" placeholder="nhập email" required>
+
+    <!--MẬT KHẨU-->
+    <label for="password">NHẬP MK</label>
+    <input type="password"  id="password" password="password" placeholder="Nhập MK" required>
+
+     <!--SĐT-->
+     <label for="phone">NHẬP SĐT</label>
+     <input type="phone" id="phone" phone="phone" placeholder="NHẬP SỐ ĐIỆN THOẠI" required>
+
+      <!-- Ngày sinh -->
+    <label for="dob">Ngày sinh</label>
+    <input type="date" id="dob" name="dob">
+
+     <!-- Giới tính -->
+    <label>Giới tính</label>
+    <input type="radio" id="male" name="gender" value="male"> <label for="male">NAM</label>
+    <input type="radio" id="female" name="gender" value="female"><label for="female">NỮ</label>
+
+     <!-- Sở thích -->
+    <label>SỞ THÍCH</label>
+    <input type="checkbox" id="travel" name="hobby" value="travel">Lọ
+    <input type="checkbox" id="taxi" name="hobby" value="taxi">sex
+    <input type="checkbox" id="soccer" name="hobby" value="soccer">jav
+    
+   <!-- Quốc gia -->
+    <label for="country">Quốc gia</label>
+    <select id="country" name="country">
+      <option value="">--Chọn quốc gia--</option>
+      <option value="vn">Việt Nam</option>
+      <option value="us">Mỹ</option>
+      <option value="jp">Nhật Bản</option>
+    </select>
+
+</body>
+</html>
